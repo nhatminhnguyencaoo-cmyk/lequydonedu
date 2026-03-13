@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THPT Lê Quý Đôn</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(135deg,#003366,#0066cc);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:45px;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+}
+
+/* NAV */
+
+nav{
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+}
+
+nav li{
+margin:15px;
+}
+
+nav a{
+text-decoration:none;
+font-weight:500;
+color:#003366;
+}
+
+nav a:hover{
+color:#0066cc;
+}
+
+/* SECTION */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:30px;
+color:#003366;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+color:#003366;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:14px;
+margin-bottom:15px;
+}
+
+button{
+background:#0066cc;
+border:none;
+padding:10px 18px;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#003366;
+}
+
+/* ABOUT */
+
+.about{
+text-align:center;
+line-height:1.7;
+max-width:800px;
+margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Trường THPT Lê Quý Đôn</h1>
+<p>Khám phá các lĩnh vực học tập</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#">Trang chủ</a></li>
+<li><a href="#gioithieu">Giới thiệu</a></li>
+<li><a href="#linhvuc">Lĩnh vực</a></li>
+<li><a href="#lienhe">Liên hệ</a></li>
+</ul>
+</nav>
+
+<div class="container" id="gioithieu">
+
+<h2 class="section-title">Giới thiệu</h2>
+
+<p class="about">
+Trường THPT Lê Quý Đôn là môi trường học tập năng động, nơi học sinh được phát triển toàn diện
+về kiến thức, kỹ năng và tư duy sáng tạo. Nhà trường chú trọng đào tạo trong nhiều lĩnh vực
+khoa học và xã hội để chuẩn bị cho tương lai của học sinh.
+</p>
+
+</div>
+
+<div class="container" id="linhvuc">
+
+<h2 class="section-title">Các lĩnh vực học tập</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d">
+<div class="card-content">
+<h3>Toán học</h3>
+<p>Phát triển tư duy logic và kỹ năng giải quyết vấn đề.</p>
+<button onclick="info('Toán học giúp rèn luyện tư duy logic và phân tích.')">Tìm hiểu</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31">
+<div class="card-content">
+<h3>Vật lý</h3>
+<p>Khám phá các quy luật vận động của tự nhiên.</p>
+<button onclick="info('Vật lý giúp hiểu các hiện tượng trong tự nhiên.')">Tìm hiểu</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581091870627-3c5c3d7c9a5a">
+<div class="card-content">
+<h3>Hóa học</h3>
+<p>Nghiên cứu cấu tạo và phản ứng của vật chất.</p>
+<button onclick="info('Hóa học nghiên cứu cấu trúc và phản ứng của các chất.')">Tìm hiểu</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d">
+<div class="card-content">
+<h3>Sinh học</h3>
+<p>Tìm hiểu về thế giới sinh vật và sự sống.</p>
+<button onclick="info('Sinh học nghiên cứu sự sống và môi trường.')">Tìm hiểu</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a">
+<div class="card-content">
+<h3>Ngữ văn</h3>
+<p>Phát triển khả năng ngôn ngữ và cảm thụ văn học.</p>
+<button onclick="info('Ngữ văn giúp phát triển kỹ năng viết và cảm thụ văn học.')">Tìm hiểu</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<div class="card-content">
+<h3>Tin học</h3>
+<p>Học lập trình và công nghệ thông tin hiện đại.</p>
+<button onclick="info('Tin học giúp học sinh tiếp cận công nghệ và lập trình.')">Tìm hiểu</button>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer id="lienhe">
+<p>© 2026 Trường THPT Lê Quý Đôn</p>
+<p>Email: lequydon@school.edu.vn</p>
+</footer>
+
+<script>
+
+function info(text){
+alert(text)
+}
+
+</script>
+
+</body>
+</html>
